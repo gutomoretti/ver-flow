@@ -1,0 +1,10 @@
+bin/
+obj/
+*.user
+*.swp
+*.suo
+.vs/
+**/bin/
+**/obj/
+TestResults/
+.DS_Store
